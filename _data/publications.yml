@@ -51,6 +51,7 @@
   links:
     project: "/projects/floss/"
     paper: "https://arxiv.org/pdf/2609.02748"
+    code: "https://github.com/lucasdegeorge/fv-loss"
 
 
 - title: "MIRO: MultI-Reward cOnditioned pretraining improves T2I quality and efficiency"
